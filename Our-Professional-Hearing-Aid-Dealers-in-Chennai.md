@@ -1,0 +1,11 @@
+In generally hearing aid is to create the main purpose for not sound audible to persons with hearing loss. Hearing aids are classified such as medical devices of the respective of regulations. Denoc is one of the best audiologist in chennai in our centre most of the hearing aid products and high-quality treatment are going on.  The Hearing losses patients are wearing the hearing aid for example body-worn, behind the ear, in the ear, invisible in canal hearing aid, extended wear hearing aid and eyeglass aid.  In our Denoc [hearing aid dealers in chennai](https://www.denochearing.com/micro-hearing-aid/) services are PURE TONE AUDIOMETRY, IMPEDENCE AUDIOMETRY, VEMP, SPEECH AUDIOMETRY, AUDITORY BRAIN RESPONSE, HEARING AID REPAIR AND SERVICES, and SPEECH THERAPY.
+![Hearing aid centre in chennai](https://www.denochearing.com/wp-content/uploads/2015/11/x37.jpg)
+Pure Tone Audiometry 
+Pure tone audiometry is kind of behavior hearing test doctors are checking a measured the severity and balance of hearing loss patients. To the hearing aid care was provided will be able to tell that degree of hearing loss or are suffering from affects one or both ears. The result of hearing analysis is a plotted audiogram in this display of intensity such as frequency of function 
+Impedence Audiometry 
+In the doctors are check the test of impedence to evaluate acoustic reflex pathways such as cranial nerves of auditory brainstem. In this test measurement of energy or air pressure flow involve the ear canal, eardrum and etc. using this test we not directly access from sensitivity in the result are interpreted in conjunction with the measure.   
+Speech Therapy 
+ In our hearing care such as important services is a speech therapy because in this treatment to improve communication skills for hearing losses kids. In our centre staffs are well educated and trained to treat and support children with the speech loss disaster dyspraxia, and auditory processing disorder. Most children‘s are speech therapy helps to increase the confidence to talk kids by making them feel less frustrated while speaking with friends are family members.
+Hearing Aid Repair and Services  
+Denoc hearing care is the best hearing built repair and services station all staffs are well trained to handle the hearing aid. 
+
